@@ -15,7 +15,7 @@ What is wrong with the challenges? They are easy(!) and/but Udacity's auto-grade
 Why scholarships? I have already mentioned that Udacity and Google are thinking that they are doing something great but is it? Why do companies announce competitions and establish courses?
 Simple: Marking is the way animals distinguish they own kind from strangers. In the world of man, the marking is the pattern of thinking. It is some sort of friend-foe identification. Nobody needs the Nanodegree certificate but Google. If you have been through a program and accomplished it, so you haven't become a developer but has inherited the Google's pattern of thinking.
 <br>![congrats - evangelion](https://media.tenor.com/images/ef963c721eef1b0f92b8d549665ef236/tenor.gif)
-![congrats](https://i.imgur.com/kNvw9gN.gif)
+![congrats - evangelion](https://media.tenor.com/images/ef963c721eef1b0f92b8d549665ef236/tenor.gif)
 Recently, I got accepted to the DataArt's (outsource company) course by solving easy algorithms and riddles. 
 
 
