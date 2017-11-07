@@ -13,8 +13,8 @@ What is wrong with the challenges? They are easy(!) plus there is something wron
 
 ## If(achievementUnlocked){
 You are one of the 6.000 + (5.000 in the US) students that were cool enough to get the fully sponsored Nanodegree program by Google. 🎊 🎉 🎊 🎊 🎉 🎉 🎊 🎊 🎉 🎉 🎊 🎉 YAY!
-<br><style color="red">Hold it! To order!</style>
-https://soundcloud.com/milulumilu/phoenix-wright-ace-attorney-10
+<br><b>Hold it! To order!</b>
+<br>https://soundcloud.com/milulumilu/phoenix-wright-ace-attorney-10
 
 ## You can't handle the truth
 Why scholarships? I have already mentioned that Udacity and Google are thinking that they are doing something great but is it? Why do companies announce competitions and establish courses?
