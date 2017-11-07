@@ -16,7 +16,7 @@ Why scholarships? I have already mentioned that Udacity and Google are thinking 
 Simple: Marking is the way animals distinguish they own kind from strangers. In the world of man, the marking is the pattern of thinking. It is some sort of friend-foe identification. Nobody needs the Nanodegree certificate but Google. If you have been through a program and accomplished it, so you haven't become a developer but has inherited the Google's pattern of thinking.
 <br>![congrats - evangelion](https://media.tenor.com/images/ef963c721eef1b0f92b8d549665ef236/tenor.gif)
 ![congrats - evangelion](https://media.tenor.com/images/ef963c721eef1b0f92b8d549665ef236/tenor.gif)
-<nr>
+<hr>
 Recently, I got accepted to the DataArt's (outsource company) course by solving easy algorithms and riddles. 
 
 
