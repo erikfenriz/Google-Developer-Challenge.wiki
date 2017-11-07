@@ -21,7 +21,7 @@ Simple: marking is the way animals distinguish they own kind from strangers. In 
 <hr>
 Recently, I got accepted to the DataArt's (outsource company) course by solving easy algorithms and riddles. 
 As usual, the lure is a certificate. Rules as always simple: attend all lectures and get it. But they went deeper, announcing a "hall of fame game mode":
-- Create a social network! You will be given a work of statement and a mentor! Go divide into groups. By the end of the course with the project done you receive another certificate with A+ in vacuum.
+<br>- Create a social network! You will be given a work of statement and a mentor! Go divide into groups. By the end of the course with the project done you receive another certificate with A+ in vacuum.
 <br><strong>Getting an idea now?</strong>
 <br>There are no success stories that are related to the only one resource.
 
