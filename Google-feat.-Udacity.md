@@ -11,6 +11,11 @@ There are about,<a href="https://blog.udacity.com/2017/09/announcing-60000-chall
 To be recognized as a worthy we need to: participate in the discussion board aka slack Google Challenge channel (online students would "appreciate") and accomplish challenges that will be evaluated by Udacity to verify our coolness. Easy!
 What is wrong with the challenges? They are easy(!) plus there is something wrong with the Udacity's auto-grader that isn't capable of evaluating good from bad from ugly. So, usually, it is okay to get stuck. Also, it is easy to get lost within the course and skip a lesson or two. The only valid way to check the progression are the checkmarks that appear anywhere you click and doesn't mean that you have accomplished any. So it is important to be consistent.
 
+## If(achievementUnlocked){}
+You are one of the 6.000 + (5.000 in the US) students that were cool enough to get the fully sponsored Nanodegree program by Google. 🎊 🎉 🎊 🎊 🎉 🎉 🎊 🎊 🎉 🎉 🎊 🎉 
+Hold it! To order!
+https://soundcloud.com/milulumilu/phoenix-wright-ace-attorney-10
+
 ## You can't handle the truth
 Why scholarships? I have already mentioned that Udacity and Google are thinking that they are doing something great but is it? Why do companies announce competitions and establish courses?
 Simple: marking is the way animals distinguish they own kind from strangers. In the world of man, the marking is the pattern of thinking. It is some sort of friend-foe identification. Nobody needs the Nanodegree certificate but Google. If you have been through a program and accomplished it, so you haven't become a developer but has inherited the Google's pattern of thinking.
