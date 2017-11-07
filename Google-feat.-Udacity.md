@@ -21,7 +21,7 @@ You are one of the 6.000 + (5.000 in the US) students that were cool enough to g
 <br>&bull; The program has only one project.
 <br>&bull; Nanodegree program doesn't hide the syllabus from us. Not a problem to find needed information elsewhere.
 <br>&bull; 3 months Google Challenge + 6 months Nanodegree is quite a long period.
-<br>&bull; If it is a "getting started pack" routine, then yes, otherwise - no.
+<br><b>Summary:</b> if it is a "getting started pack" routine, then yes, otherwise - do not rely on it.
 
 ## }You can't handle the truth
 Why scholarships? I have already mentioned that Udacity and Google are thinking that they are doing something great but is it? Why do companies announce competitions and establish courses?
