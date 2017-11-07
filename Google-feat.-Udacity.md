@@ -15,7 +15,8 @@ What is wrong with the challenges? They are easy(!) plus there is something wron
 You are one of the 6.000 + (5.000 in the US) students that were cool enough to get the fully sponsored Nanodegree program by Google. 🎊 🎉 🎊 🎊 🎉 🎉 🎊 🎊 🎉 🎉 🎊 🎉 YAY!
 <br><b>Hold it! To order!</b>
 <br>https://soundcloud.com/milulumilu/phoenix-wright-ace-attorney-10
-<br><b>Examination begins</b>
+<br><b>Let's summarize what we've got here</b>
+<br>You have 3 month to accomplish easy-to-win challenge where you are evaluated by unclear criteria.
 
 ## You can't handle the truth
 Why scholarships? I have already mentioned that Udacity and Google are thinking that they are doing something great but is it? Why do companies announce competitions and establish courses?
