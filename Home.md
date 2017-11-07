@@ -11,9 +11,10 @@ Note: 6 months Nanodegree = 1200$
 To be recognized as a worthy we need to: participate in the discussion board aka slack Google Challenge channel (online students would "appreciate") and accomplish challenges that will be evaluated by Udacity to verify our coolness. Easy!
 What is wrong with the challenges? They are easy(!) and/but Udacity's auto-grader isn't capable of evaluating good from bad from ugly. So, usually, it is okay to get stuck. Also, the it is easy to get lost within the course and skip a lesson or two. The only valid way to check the progression are the checkmarks that appear anywhere you click. So it is important to be consistent.
 
+## You can't handle the truth
 Why scholarships? I have already mentioned that Udacity and Google are thinking that they are doing something great but is it? Why do companies announce competitions and establish courses?
-Simple: Marking is the way animals distinguish they own kind from strangers. In the world of man, the marking is the pattern of thinking. It is some sort of friend-foe identification. Nobody needs the Nanodegree certificate but Google. If you have been through a program and accomplished it, so ![congrats - evangelion](https://media.tenor.com/images/ef963c721eef1b0f92b8d549665ef236/tenor.gif)
-you haven't become a developer but has inherited the Google's pattern of thinking.
+Simple: Marking is the way animals distinguish they own kind from strangers. In the world of man, the marking is the pattern of thinking. It is some sort of friend-foe identification. Nobody needs the Nanodegree certificate but Google. If you have been through a program and accomplished it, so you haven't become a developer but has inherited the Google's pattern of thinking.
+![congrats - evangelion](https://media.tenor.com/images/ef963c721eef1b0f92b8d549665ef236/tenor.gif)
 
 Recently, I got accepted to the DataArt's (outsource company) course by solving easy algorithms and riddles. 
 
