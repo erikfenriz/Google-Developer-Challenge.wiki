@@ -4,7 +4,7 @@ The year 2017...everyone had a desire to become a developer...
 everything that is happening is trying to touch the point of perfection.
 Google and Udacity are thinking that they are doing something great, people are thinking that they are going to crack the class and easily become a developer. Hold it! *that was holdable*
 ![Phoenix sips coffee](https://media.giphy.com/media/sHkPvvvhGGKIM/giphy.gif)<br>
-There are about,[https://blog.udacity.com/2017/09/announcing-60000-challenge-scholarships-udacity-google.html](as an article on Udacity states), 60000 participants in the program (+50000 from the US). The current slack channel where I am in holds an array of over 7000 students. The challenge (phase 1) takes 3 months to accomplish. If you are cool enough for this school, you will transcend to the phase 2 which is the actual Nanodegree, which takes 6 months to accomplish.
+There are about, [https://blog.udacity.com/2017/09/announcing-60000-challenge-scholarships-udacity-google.html](as an article on Udacity states) , 60000 participants in the program (+50000 from the US). The current slack channel where I am in holds an array of over 7000 students. The challenge (phase 1) takes 3 months to accomplish. If you are cool enough for this school, you will transcend to the phase 2 which is the actual Nanodegree, which takes 6 months to accomplish.
 Note: 6 months Nanodegree = 1200$
 
 
