@@ -17,6 +17,7 @@ Simple: Marking is the way animals distinguish they own kind from strangers. In 
 <br>![congrats - evangelion](https://i.giphy.com/media/s42W9v4peKmR2/giphy.webp)
 ![congrats - evangelion](https://media.giphy.com/media/DRd61Bpdxtxlu/giphy.gif)
 ![congrats - evangelion](https://media.giphy.com/media/xDqiPsVSWRVrq/giphy.gif)
+<br>Which is not bad if you are not a computer programmer prodigy.
 <hr>
 Recently, I got accepted to the DataArt's (outsource company) course by solving easy algorithms and riddles. 
 
