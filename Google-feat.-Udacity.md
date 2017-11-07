@@ -9,7 +9,7 @@ There are about,<a href="https://blog.udacity.com/2017/09/announcing-60000-chall
 
 ## Simple rules
 To be recognized as a worthy we need to: participate in the discussion board aka slack Google Challenge channel (online students would "appreciate") and accomplish challenges that will be evaluated by Udacity to verify our coolness. Easy!
-What is wrong with the challenges? They are easy(!) plus there is something wrong with the Udacity's auto-grader that isn't capable of evaluating good from bad from ugly. So, usually, it is okay to get stuck. Also, it is easy to get lost within the course and skip a lesson or two. The only valid way to check the progression are the checkmarks that appear anywhere you click and doesn't mean that you have accomplished any. So it is important to be consistent.
+But there is a problem with the challenges. They are too basic(!) plus there is something wrong with the Udacity's auto-grader that isn't capable of evaluating good from bad from ugly. So, usually, it is okay to get stuck. Also, it is easy to get lost within the course and skip a lesson or two. The only valid way to check the progression are the checkmarks that appear anywhere you click and doesn't mean that you have accomplished any. So it is important to be consistent.
 
 ## If(achievementUnlocked){
 You are one of the 6.000 + (5.000 in the US) students that were cool enough to get the fully sponsored Nanodegree program by Google. 🎊 🎉 🎊 🎊 🎉 🎉 🎊 🎊 🎉 🎉 🎊 🎉 YAY!
