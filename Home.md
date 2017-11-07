@@ -1,0 +1,24 @@
+## Welcome to the Google-Developer-Challenge wiki!
+The year 2017...everyone had a desire to become a developer...
+### On the way to greatness concerns not only the students that were lucky to enroll in the program but also Google itself;
+everything that is happening is trying to touch the point of perfection.
+Google and Udacity are thinking that they are doing something great, people are thinking that they are going to crack the class and easily become a developer. Hold it! *that was holdable*
+![Phoenix sips coffee](https://media.giphy.com/media/sHkPvvvhGGKIM/giphy.gif)
+There are about,<a href="https://blog.udacity.com/2017/09/announcing-60000-challenge-scholarships-udacity-google.html"states>as an article on Udacity states</a>, 60000 participants in the program (+50000 from the US). The current slack channel where I am in holds an array of over 7000 students. The challenge (phase 1) takes 3 months to accomplish. If you are cool enough for this school, you will transcend to the phase 2 which is the actual Nanodegree, which takes 6 months to accomplish.
+Note: 6 months Nanodegree = 1200$
+
+## Simple rules
+To be recognized as a worthy we need to: participate in the discussion board aka slack Google Challenge channel (online students would "appreciate") and accomplish challenges that will be evaluated by Udacity to verify our coolness. Easy!
+What is wrong with the challenges? They are easy(!) and/but Udacity's auto-grader isn't capable of evaluating good from bad from ugly. So, usually, it is okay to get stuck. Also, the it is easy to get lost within the course and skip a lesson or two. The only valid way to check the progression are the checkmarks that appear anywhere you click. So it is important to be consistent.
+
+Why scholarships? I have already mentioned that Udacity and Google are thinking that they are doing something great but is it? Why do companies announce competitions and establish courses?
+Simple: Marking is the way animals distinguish they own kind from strangers. In the world of man, the marking is the pattern of thinking. It is some sort of friend-foe identification. Nobody needs the Nanodegree certificate but Google. If you have been through a program and accomplished it, so ![congrats - evangelion](https://media.tenor.com/images/ef963c721eef1b0f92b8d549665ef236/tenor.gif)
+you haven't become a developer but has inherited the Google's pattern of thinking.
+
+Recently, I got accepted to the DataArt's (outsource company) course by solving easy algorithms and riddles. 
+
+
+There are no success stories that are related to the only one resource.
+
+
+
