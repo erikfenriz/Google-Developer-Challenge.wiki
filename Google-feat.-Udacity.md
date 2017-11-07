@@ -13,7 +13,7 @@ What is wrong with the challenges? They are easy(!) plus there is something wron
 
 ## You can't handle the truth
 Why scholarships? I have already mentioned that Udacity and Google are thinking that they are doing something great but is it? Why do companies announce competitions and establish courses?
-Simple: Marking is the way animals distinguish they own kind from strangers. In the world of man, the marking is the pattern of thinking. It is some sort of friend-foe identification. Nobody needs the Nanodegree certificate but Google. If you have been through a program and accomplished it, so you haven't become a developer but has inherited the Google's pattern of thinking.
+Simple: marking is the way animals distinguish they own kind from strangers. In the world of man, the marking is the pattern of thinking. It is some sort of friend-foe identification. Nobody needs the Nanodegree certificate but Google. If you have been through a program and accomplished it, so you haven't become a developer but has inherited the Google's pattern of thinking.
 <br>![congrats - evangelion](https://i.giphy.com/media/s42W9v4peKmR2/giphy.webp)
 ![congrats - evangelion](https://media.giphy.com/media/DRd61Bpdxtxlu/giphy.gif)
 ![congrats - evangelion](https://media.giphy.com/media/xDqiPsVSWRVrq/giphy.gif)
