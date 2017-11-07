@@ -24,7 +24,7 @@ As usual, the lure is a certificate. Rules as always simple: attend all lectures
 <br><i>- Create a social network! You will be given a work of statement and a mentor! Go divide into groups. By the end of the course with the project done you receive another certificate with A+ in vacuum.</i>
 <br>...
 <br><strong>Getting the idea now?</strong>
-<br>There are no success stories that are related to the only one resource.
-
+<br>
+<br>There are no success stories that are related to the only one resource, to the only one person, to the only one condition. If it is then it isn't a success story. All other cases include this statement: you are being brainwashed.
 
 
