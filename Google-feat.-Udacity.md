@@ -16,9 +16,9 @@ You are one of the 6.000 + (5.000 in the US) students that were cool enough to g
 <br><b>Hold it! To order!</b>
 <br>https://soundcloud.com/milulumilu/phoenix-wright-ace-attorney-10
 <br><b>Let's summarize what we've got:</b>
-<br>1. We have 3 month to accomplish easy-to-win challenge where we are evaluated by unclear criteria.
-<br>2. We are encouraged to write on the discussion board during the challenge period where people are trying to be sweet to get more points in vacuum
-<br>* The program has only one project.
+<br>&bull; We have 3 month to accomplish easy-to-win challenge where we are evaluated by unclear criteria.
+<br>&bull; We are encouraged to write on the discussion board during the challenge period where people are trying to be sweet to get more points in vacuum
+<br>&bull; The program has only one project.
 
 ## You can't handle the truth
 Why scholarships? I have already mentioned that Udacity and Google are thinking that they are doing something great but is it? Why do companies announce competitions and establish courses?
