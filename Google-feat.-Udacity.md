@@ -1,5 +1,5 @@
 ## Welcome to the Google-Developer-Challenge wiki!
-The year 2017...everyone had a desire to become a developer...
+The year 2017...everyone had the desire to become a developer...
 ### On the way to greatness concerns not only the students that were lucky to enroll in the program but also Google itself;
 everything that is happening is trying to touch the point of perfection.
 Google and Udacity are thinking that they are doing something great, people are thinking that they are going to crack the class and easily become a developer. Hold it! *that was holdable*
