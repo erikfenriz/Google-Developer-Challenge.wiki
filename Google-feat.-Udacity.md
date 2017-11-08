@@ -32,11 +32,9 @@ Simple: marking is the way animals distinguish their own kind from strangers. In
 <br><em>Which is not bad if you are not a computer programmer prodigy.</em>
 <hr>
 Recently, I got accepted to the DataArt's (outsource company) course by solving easy algorithms and riddles. 
-As usual, the lure is a certificate. Rules are as always simple: attend all lectures and get it! But they went deeper, announcing a "hall of fame game mode":
+As usual, the lure is a certificate. Rules are simple as always: attend all lectures and get it! But they went deeper, announcing a "hall of fame game mode":
 <br><i>- Create a social network! You will be given a work of statement and a mentor! Go divide into groups. By the end of the course with the project done you receive another certificate with A+ in vacuum.</i>
 <br>...
 <br><strong>Getting the idea now?</strong>
 <br>
 <br><sup>Post scriptum: </sup>There are no success stories that are related to the only one resource, to the only one person, to the only one condition. If it is, then it isn't a success story. In all other cases you are being brainwashed.
-
-
