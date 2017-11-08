@@ -39,6 +39,6 @@ As usual, the lure is a certificate. Rules as always simple: attend all lectures
 <br>
 <br>
 
-<br><sup>Post scriptum:</sup>There are no success stories that are related to the only one resource, to the only one person, to the only one condition. If it is, then it isn't a success story. In all other cases you are being brainwashed.
+<br><sup>Post scriptum: </sup>There are no success stories that are related to the only one resource, to the only one person, to the only one condition. If it is, then it isn't a success story. In all other cases you are being brainwashed.
 
 
