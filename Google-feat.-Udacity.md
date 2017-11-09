@@ -26,7 +26,7 @@ You are one of the 6.000 + (5.000 in the US) students that were cool enough to g
 ## }You can't handle the truth
 Why scholarships? I have already mentioned that Udacity and Google are thinking that they are doing something great but is it? Why do companies announce competitions and establish courses?
 Simple: marking is the way animals distinguish their own kind from strangers. In the world of man, the marking is the pattern of thinking. It is some sort of friend-foe identification. Nobody needs the Nanodegree certificate but Google. If you have been through a program and accomplished it, so you haven't become a developer but has inherited the Google's pattern of thinking.
-<br>![congrats - evangelion](https://i.giphy.com/media/s42W9v4peKmR2/giphy.webp)
+<br>![congrats - evangelion](https://i.giphy.com/media/s42W9v4peKmR2/giphy.gif)
 ![congrats - evangelion](https://media.giphy.com/media/DRd61Bpdxtxlu/giphy.gif)
 ![congrats - evangelion](https://media.giphy.com/media/xDqiPsVSWRVrq/giphy.gif)
 <br><em>Which is not bad if you are not a computer programmer prodigy.</em>
