@@ -17,7 +17,7 @@ You are one of the 6.000 + (5.000 in the US) students that were cool enough to g
 <br>https://soundcloud.com/milulumilu/phoenix-wright-ace-attorney-10
 <br><b>Let's summarize what we've got:</b>
 <br>&bull; We have 3 month to accomplish easy-to-win challenge where we are evaluated by unclear criteria.
-<br>&bull; Even if the course is accomplished in a week, we are encouraged to write on the discussion board during the challenge period where people are trying to be sweet to get more points in vacuum. //*as if they were not hypocrites*)
+<br>&bull; Even if the course is accomplished in a week, we are encouraged to write on the discussion board during the challenge period where people are trying to be sweet to get more points in vacuum. //*as if they were not hypocrites*
 <br>&bull; The program has only one project.
 <br>&bull; Nanodegree program doesn't hide the syllabus from us. Not a problem to find needed information elsewhere.
 <br>&bull; 3 months Google Challenge + 6 months Nanodegree is quite a long period.
